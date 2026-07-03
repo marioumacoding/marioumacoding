@@ -5,7 +5,7 @@
 
 ### 💼 Experience
 
-* **Data Analyst | REI Lead Pros** *(Jul 2024 - Present)*
+* **Data Analyst | REI Lead Pros** *(Jul 2024 - Jul 2026)*
 * **Data Analyst Intern | CORELIA Meapal** *(Oct 2025 - Dec 2025)*
 * **Dell Summer Academy Intern | Dell Technologies** *(Aug 2025 - Sep 2025)*
 * **IT Technical Support Intern | MCV Company** *(Jun 2023 - Jul 2023)*
@@ -29,7 +29,7 @@
 
 ### 🎓 Education & Highlights
 
-* **Canadian International College** | B.Sc. Computer Science *(Expected Jun 2026, GPA: 3.61)
+* **Canadian International College** | B.Sc. Computer Science (GPA: 3.62)
 * **Competitions:** Ranked 120th out of 400+ teams at the Egyptian Collegiate Programming Contest (ECPC 2023)
 * **Leadership & Community:** Scout Leader (May 2023 - Present) & Software Developer Member at GDSC Cairo University
 
