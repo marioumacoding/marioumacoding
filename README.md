@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Mariam Medhat!
 
- Data Scientist | Fresh Computer Science Graduate
+Associate Software Engineer
 ---
 
 ### 💼 Experience
