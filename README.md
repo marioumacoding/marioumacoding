@@ -5,6 +5,8 @@
 
 ### 💼 Experience
 
+* **Associate Software Engineer | Capgemini** *(Oct 2026 - Present)*
+* **IT Business Analyst | Beyti - an Almarai Subsidiary** *(Jul 2026 - Sep 2026)*
 * **Data Analyst | REI Lead Pros** *(Jul 2024 - Jul 2026)*
 * **Data Analyst Intern | CORELIA Meapal** *(Oct 2025 - Dec 2025)*
 * **Dell Summer Academy Intern | Dell Technologies** *(Aug 2025 - Sep 2025)*
